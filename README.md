@@ -4,7 +4,7 @@ Protótipo acadêmico que monitora um motorista por uma câmera comum e detecta,
 **sonolência** (olhos fechados por tempo prolongado) e **uso de celular**, com MediaPipe e YOLOv8n.
 
 PUC Minas, Campus Poços de Caldas · Visão Computacional e Realidade Misturada · Prof. Will Machado
-Integrantes: Pedro Henrique Franco Moreira Amaral, Artur Carlo Costa Padua, Enzo Batista Salerno, João Henrique de Oliveira
+Integrantes: Pedro Henrique Franco Moreira Amaral, Artur Carlo Costa Padua, Enzo Batista Salerno, João Henrique de Oliveira, Rafael de Castro Brito
 
 > Protótipo acadêmico, testado só em ambiente simulado. Não é um sistema de segurança automotiva certificado.
 
